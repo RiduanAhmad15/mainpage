@@ -1,0 +1,18 @@
+{
+  // Cloudflare Worker for the ListedIn main page
+  "name": "mainpage",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    // Run the worker first so listedin.org always redirects to www
+    "run_worker_first": true
+  },
+  "workers_dev": true,
+  // listedin.org must be a zone in this Cloudflare account
+  "routes": [
+    { "pattern": "www.listedin.org", "custom_domain": true },
+    { "pattern": "listedin.org", "custom_domain": true }
+  ]
+}
