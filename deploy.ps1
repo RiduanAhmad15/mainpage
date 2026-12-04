@@ -8,7 +8,7 @@ Write-Host "1/3  Preparing git..." -ForegroundColor Cyan
 if (-not (Test-Path .git)) { git init -b main | Out-Null }
 git add -A
 git diff --cached --quiet
-if ($LASTEXITCODE -ne 0) { git commit -m "ListedIn main page v1.0 - Site Build by MohdR" | Out-Null }
+if ($LASTEXITCODE -ne 0) { git commit -m "ListedIn main page update - Site Build by MohdR" | Out-Null }
 
 Write-Host "2/3  Pushing to GitHub $Repo ..." -ForegroundColor Cyan
 $null = gh repo view $Repo 2>&1

@@ -1,15 +1,17 @@
-# ListedIn — Main Page (v1.0)
+# ListedIn — Main Page (v1.2 · Winter Edition)
 
-A cork noticeboard home page for **www.listedin.org**. Sticky notes link to each app, and a Singapore-style hanging calendar shows the current month (Singapore time).
+A cork noticeboard home page for **www.listedin.org**. Sticky notes link to each app, grouped into sections, and a Singapore-style hanging calendar shows the current month (Singapore time). The Winter Edition adds twinkling fairy lights, snow on the frame and gentle snowfall (turned off for visitors who prefer reduced motion).
 
-| Note | Link |
-|---|---|
-| Nur Du'a — about du'a | https://nurdua.listedin.org |
-| Digital Halaqah — about hadith | https://digitalhalaqah.lovable.app |
-| UbatGo — about medicine | https://ubatgo.ridbuildvalue.workers.dev |
-| Craft Note — more apps coming soon | — |
+| Section | Note | Link |
+|---|---|---|
+| Way of Life | Nur Du'a — about du'a | https://nurdua.listedin.org |
+| Way of Life | Digital Halaqah — about hadith | https://digitalhalaqah.lovable.app |
+| Useful Info | UbatGo — about medicine | https://ubatgo.ridbuildvalue.workers.dev |
+| Useful Info | Craft Note — more apps coming soon | — |
+| Sports & Recreation | Pickleball Ratings — beginner DUPR | https://beginner-dupr.listedin.org/ |
+| Sports & Recreation | Mini-Congkak — game | https://mini-congkak.listedin.org/ |
 
-Signed **AiGenRidz** · Version 1.0 · Site Build by MohdR
+Signed **AiGenRidz** · Version 1.2 · Winter Edition · Site Build by MohdR
 
 ## Deploy
 
@@ -23,4 +25,4 @@ If `listedin.org` or `www.listedin.org` already has a DNS record, Cloudflare wil
 
 ## Add a new app later
 
-Copy one `<a class="note ...">` block in `public/index.html`, change the link, title, tag and text, then run `deploy.ps1` again.
+Copy one `<a class="note ...">` block into the right section's `<div class="row">` in `public/index.html`, change the link, title, tag and text, then run `deploy.ps1` again.
